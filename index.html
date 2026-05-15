@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aaron - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">Aaron</div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Accueil</a></li>
+                    <li><a href="#about" class="nav-link">À propos</a></li>
+                    <li><a href="#projects" class="nav-link">Projets</a></li>
+                    <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-right">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Aaron</h1>
+                    <p class="hero-subtitle">
+                        <span class="typing"></span>
+                        <span class="cursor">|</span>
+                    </p>
+                    <p class="hero-description">
+                        Étudiant en L2 à l'UPC | Développeur Web | Producteur Musical | Créateur de Contenu
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+                        <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-pic">
+                        <img src="photo/WhatsApp%20Image%202026-05-15%20at%2017.03.12.jpeg" alt="Aaron">
+                    </div>
+                    <div class="floating-shapes">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="shape shape-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>À propos de moi</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Salut! Je suis Aaron, étudiant en deuxième année de licence à l'Université Protestante au Congo (UPC) à Kinshasa. 
+                        Je suis passionné par le développement web et je crée des solutions numériques élégantes. Je m'intéresse aussi à la production musicale et à la création de contenus audiovisuels.
+                    </p>
+                    <p>
+                        Avec mes connaissances en développement full-stack, je crée des applications web modernes qui combinent design attrayant et performance. 
+                        Diplômé scientifique avec 76% du Complexe Scolaire Paulin de l'Éternel, je suis toujours prêt à relever de nouveaux défis et à explorer les frontières entre technologie et créativité.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>Kinshasa</h3>
+                            <p>République Démocratique du Congo</p>
+                        </div>
+                        <div class="stat">
+                            <h3>L2</h3>
+                            <p>Licence à l'UPC</p>
+                        </div>
+                        <div class="stat">
+                            <h3>76%</h3>
+                            <p>Diplôme Scientifique</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills">
+                    <h3>Mes Compétences</h3>
+                    <div class="skills-grid">
+                        <!-- Compétence 1 -->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                            <span class="skill-percent">95%</span>
+                        </div>
+
+                        <!-- Compétence 2 -->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fab fa-css3-alt"></i>
+                                <span>CSS</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+
+                        <!-- Compétence 3 -->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fab fa-js"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                            <span class="skill-percent">88%</span>
+                        </div>
+
+                        <!-- Compétence 4 -->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fab fa-php"></i>
+                                <span>PHP</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+
+                        <!-- Compétence 5 -->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fas fa-database"></i>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="82"></div>
+                            </div>
+                            <span class="skill-percent">82%</span>
+                        </div>
+
+                        <!-- Compétence 6 -->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fab fa-java"></i>
+                                <span>Java</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                            <span class="skill-percent">80%</span>
+                        </div>
+
+                        <!-- Compétence 7 -->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fas fa-microchip"></i>
+                                <span>Arduino</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="78"></div>
+                            </div>
+                            <span class="skill-percent">78%</span>
+                        </div>
+
+                        <!-- Compétence 8 -->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fas fa-responsive"></i>
+                                <span>Responsive</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                            <span class="skill-percent">92%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Galerie</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <img src="photo/WhatsApp%20Image%202026-05-15%20at%2017.03.12.jpeg" alt="Photo 1">
+                    <div class="gallery-overlay"><p>Moments créatifs</p></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="photo/WhatsApp%20Image%202026-05-15%20at%2017.06.04.jpeg" alt="Photo 2">
+                    <div class="gallery-overlay"><p>Studio musical</p></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="photo/WhatsApp%20Image%202026-05-15%20at%2017.06.04%20%281%29.jpeg" alt="Photo 3">
+                    <div class="gallery-overlay"><p>Événement à Kinshasa</p></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="photo/WhatsApp%20Image%202026-05-15%20at%2017.06.05.jpeg" alt="Photo 4">
+                    <div class="gallery-overlay"><p>Projet artistique</p></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="photo/WhatsApp%20Image%202026-05-15%20at%2017.06.05%20%281%29.jpeg" alt="Photo 5">
+                    <div class="gallery-overlay"><p>Création audiovisuelle</p></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="photo/WhatsApp%20Image%202026-05-15%20at%2017.07.13.jpeg" alt="Photo 6">
+                    <div class="gallery-overlay"><p>Inspiration personnelle</p></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="photo/WhatsApp%20Image%202026-05-15%20at%2017.07.14.jpeg" alt="Photo 7">
+                    <div class="gallery-overlay"><p>Ambiance créative</p></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="photo/WhatsApp%20Image%202026-05-15%20at%2017.07.21.jpeg" alt="Photo 8">
+                    <div class="gallery-overlay"><p>Moments d'études</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mes Projets</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Projet 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1576091160550-112173f7f869?w=500&h=300&fit=crop" alt="Système hospitalier">
+                        <div class="project-overlay">
+                            <div class="project-buttons">
+                                <a href="#" class="btn btn-small"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="#" class="btn btn-small"><i class="fas fa-external-link-alt"></i> Démo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Système de gestion hospitalière</h3>
+                        <p>Application web complète pour gérer les patients, les rendez-vous et les dossiers médicaux avec base de données MySQL.</p>
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=300&fit=crop" alt="Gestion universitaire">
+                        <div class="project-overlay">
+                            <div class="project-buttons">
+                                <a href="#" class="btn btn-small"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="#" class="btn btn-small"><i class="fas fa-external-link-alt"></i> Démo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Application de gestion universitaire</h3>
+                        <p>Plateforme de gestion pour les étudiants et les enseignants permettant la gestion des cours, des notes et des absences.</p>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Swing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=500&h=300&fit=crop" alt="Projet Arduino">
+                        <div class="project-overlay">
+                            <div class="project-buttons">
+                                <a href="#" class="btn btn-small"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="#" class="btn btn-small"><i class="fas fa-external-link-alt"></i> Démo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Système Arduino avec LCD et LEDs</h3>
+                        <p>Projet IoT intégrant un Arduino avec écran LCD pour afficher les données de capteurs et contrôler des LED RGB.</p>
+                        <div class="project-tags">
+                            <span class="tag">Arduino</span>
+                            <span class="tag">C++</span>
+                            <span class="tag">IoT</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=300&fit=crop" alt="Site dynamique PHP">
+                        <div class="project-overlay">
+                            <div class="project-buttons">
+                                <a href="#" class="btn btn-small"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="#" class="btn btn-small"><i class="fas fa-external-link-alt"></i> Démo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Site web dynamique PHP/MySQL</h3>
+                        <p>Blog dynamique avec système de gestion de contenu, authentification utilisateur et base de données MySQL complète.</p>
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">HTML5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mes Services</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Développement Web</h3>
+                    <p>
+                        Création de sites web modernes, responsifs et performants 
+                        en utilisant les dernières technologies et frameworks.
+                    </p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Frontend & Backend</li>
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> SEO Optimisé</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Création de bases de données</h3>
+                    <p>
+                        Design et implémentation de bases de données robustes 
+                        et optimisées pour vos applications web et mobiles.
+                    </p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Architecture BD</li>
+                        <li><i class="fas fa-check"></i> Optimisation requêtes</li>
+                        <li><i class="fas fa-check"></i> Sécurité données</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Applications Java</h3>
+                    <p>
+                        Développement d'applications de bureau et d'entreprise 
+                        robustes avec Java et les frameworks modernes.
+                    </p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Applications Desktop</li>
+                        <li><i class="fas fa-check"></i> Gestion d'objets</li>
+                        <li><i class="fas fa-check"></i> Tests unitaires</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Projets Arduino</h3>
+                    <p>
+                        Conception et développement de projets IoT et d'électronique 
+                        avec Arduino et microcontrôleurs.
+                    </p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Capteurs & Actuateurs</li>
+                        <li><i class="fas fa-check"></i> Programmation C++</li>
+                        <li><i class="fas fa-check"></i> Prototypage rapide</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Me contacter</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Parlons ensemble!</h3>
+                    <p>
+                        Vous avez un projet en tête? Une question? N'hésitez pas à 
+                        me contacter. Je suis toujours ravi de discuter de nouvelles idées.
+                    </p>
+
+                    <div class="contact-methods">
+                        <a href="https://wa.me/243838619545" class="contact-method" target="_blank">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+243 838 619 545</p>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Aaron-Alviss" class="contact-method" target="_blank">
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p>github.com/Aaron-Alviss</p>
+                            </div>
+                        </a>
+
+                        <a href="mailto:aaronpaymer@gmail.com" class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>aaronpaymer@gmail.com</p>
+                            </div>
+                        </a>
+
+                        <a href="https://facebook.com/aaron.paymer" class="contact-method" target="_blank">
+                            <div class="contact-icon">
+                                <i class="fab fa-facebook"></i>
+                            </div>
+                            <div>
+                                <h4>Facebook</h4>
+                                <p>Aaron Paymer</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Votre nom" required>
+                        <label for="name">Nom complet</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Votre email" required>
+                        <label for="email">Adresse email</label>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Votre message" rows="6" required></textarea>
+                        <label for="message">Message</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Envoyer le message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Aaron</h3>
+                    <p>
+                        Étudiant en L2 à l'UPC, développeur web passionné et producteur musical créant des solutions numériques innovantes à Kinshasa.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Navigation rapide</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#projects">Projets</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Réseaux sociaux</h4>
+                    <div class="social-links">
+                        <a href="https://github.com/Aaron-Alviss" target="_blank" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://facebook.com/aaron.paymer" target="_blank" title="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://wa.me/243838619545" target="_blank" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:aaronpaymer@gmail.com" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aaron. Tous droits réservés.</p>
+                <p>Conçu et développé avec <i class="fas fa-heart"></i> par Aaron depuis Kinshasa</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
